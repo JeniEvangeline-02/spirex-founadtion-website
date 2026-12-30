@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | SpireX Foundation Frontend Internship</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Shared Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="SpireX Foundation Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="url(#brandGrad)" />
+            <path
+              d="M11 28L18.2 13.5L21.8 20.5L25.4 13.5L29 20.5"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M16 28L20 20L24 28"
+              stroke="#F5B82E"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="29" cy="12" r="2.6" fill="#F5B82E" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0B1F44" />
+                <stop offset="1" stop-color="#1E4DB7" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Spire<span class="brand-accent">X</span></span>
+          <span class="brand-sub">Foundation</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link" data-page="home">Home</a></li>
+          <li><a href="index.html#about" class="nav-link" data-page="about">About</a></li>
+          <li><a href="programs.html" class="nav-link" data-page="programs">Programs</a></li>
+          <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+          <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions-mobile">
+          <a href="register.html" class="btn btn-gold btn-block">Register Now</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="register.html" class="btn btn-gold btn-sm desktop-cta">Register Now</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main class="spiro-module">
+    <section class="spiro-card">
+      <div class="section-header">
+        <span class="section-tag">2026 Cohort · 1-Month · Online</span>
+        <h1 class="section-title">Frontend Internship <span class="text-royal">Registration</span></h1>
+        <p class="section-subtitle">
+          Apply to join the 1-month online SpireX Foundation developer program (available for all experience levels). Fields marked with * are required.
+        </p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullName">Full Name <span class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Wei Zhang" />
+            <span class="error-msg">Please enter your full name (at least 3 characters).</span>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email Address <span class="required">*</span></label>
+            <input type="email" id="regEmail" name="email" placeholder="you@example.com" />
+            <span class="error-msg">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+254 712 345 678" />
+            <span class="error-msg">Please enter a valid phone number.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Experience Level <span class="required">*</span></label>
+            <select id="experience" name="experience">
+              <option value="">Select your level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+            <span class="error-msg">Please select your experience level.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="course">Current Course / Program <span class="required">*</span></label>
+            <input type="text" id="course" name="course" placeholder="e.g. BSc Computer Science" />
+            <span class="error-msg">Please enter the course you are currently studying.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="portfolio">GitHub / Portfolio URL <span class="required">*</span></label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/username" />
+            <span class="error-msg">Please enter a valid URL starting with http:// or https://.</span>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="motivation">Why do you want to join? <span class="required">*</span></label>
+            <textarea id="motivation" name="motivation" placeholder="Tell us briefly about your frontend goals and what you hope to build..."></textarea>
+            <span class="error-msg">Please write at least 20 characters about your motivation.</span>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Resume / CV (PDF, DOC, DOCX — Max 5MB) <span class="required">*</span></label>
+            <div class="upload-area" id="uploadArea">
+              <input type="file" id="resumeInput" accept=".pdf,.doc,.docx" />
+              <p class="upload-title">Drag & drop your file here, or <span>browse</span></p>
+              <p class="upload-hint">Accepted formats: PDF, DOC, DOCX</p>
+            </div>
+            <div class="file-preview" id="filePreview">
+              <span id="fileName"></span>
+              <button type="button" class="remove-file" id="removeFile">Remove</button>
+            </div>
+            <span class="error-msg" id="fileError">Please upload your resume (PDF, DOC, or DOCX under 5MB).</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-lg" style="margin-top: 1.5rem;">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Confirmation Modal -->
+  <div class="confirm-modal-overlay" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-icon">✓</div>
+      <h2 id="modalTitle">Application Received!</h2>
+      <p>
+        Thank you for applying to the 1-month online SpireX Foundation Frontend Internship. We will review your application and get back to you via email.
+      </p>
+      <div class="ref-box">
+        Reference ID: <strong id="refId">SPIREX-2026-0000</strong>
+      </div>
+      <button type="button" class="btn btn-gold" id="closeModal">Done</button>
+    </div>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>
