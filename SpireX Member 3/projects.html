@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student projects, achievements and success stories at SpireX Foundation.">
+  <title>Projects & Achievements | SpireX Foundation</title>
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+
+  <!-- TEMPORARY HEADER: replace with Team Lead's common header -->
+  <header class="site-header">
+    <a class="brand" href="index.html">SpireX Foundation</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Projects &amp; Achievements</h1>
+      <p>See what our students build, learn and accomplish.</p>
+      <a class="btn" href="#projects">Explore Projects</a>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects Showcase</h2>
+      <div class="controls">
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+        <label class="search">
+          <span class="sr-only">Search projects</span>
+          <input type="search" id="search" placeholder="Search projects or technology">
+        </label>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section class="section alt" id="achievements">
+      <h2>Achievements &amp; Recognition</h2>
+      <p class="note">Sample content: replace with verified SpireX achievements.</p>
+      <div class="grid" id="achievementGrid"></div>
+    </section>
+
+    <section class="section" id="stories">
+      <h2>Student Success Stories</h2>
+      <p class="note">Sample content: replace with real stories, with each student's permission.</p>
+      <div class="grid" id="storyGrid"></div>
+    </section>
+
+    <section class="cta">
+      <h2>Want to build your own project?</h2>
+      <a class="btn" href="contact.html">Join an Internship</a>
+    </section>
+  </main>
+
+  <!-- TEMPORARY FOOTER: replace with Team Lead's common footer -->
+  <footer class="site-footer">&copy; <span id="year"></span> SpireX Foundation</footer>
+
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <button class="close" id="closeModal" type="button" aria-label="Close">&times;</button>
+    <img id="modalImage" src="" alt="">
+    <div class="modal-body">
+      <span class="tag" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDetails"></p>
+      <h4>Key features</h4>
+      <ul id="modalFeatures"></ul>
+      <h4>Technologies</h4>
+      <div class="chips" id="modalTech"></div>
+    </div>
+  </dialog>
+
+  <script src="projects.js"></script>
+</body>
+</html>
