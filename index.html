@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="SpireX Foundation — Empowering Innovation. Building Tomorrow. Student development, practical learning, technology, innovation, and career growth."
+  />
+  <title>SpireX Foundation | Empowering Innovation. Building Tomorrow.</title>
+
+  <!-- Modern Typography: Poppins with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION (Shared across team pages)
+       Other members can reuse this markup with style.css & script.js
+       Placeholder page links: programs.html, projects.html, contact.html
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="SpireX Foundation Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="url(#brandGrad)" />
+            <path
+              d="M11 28L18.2 13.5L21.8 20.5L25.4 13.5L29 20.5"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M16 28L20 20L24 28"
+              stroke="#F5B82E"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="29" cy="12" r="2.6" fill="#F5B82E" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0B1F44" />
+                <stop offset="1" stop-color="#1E4DB7" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Spire<span class="brand-accent">X</span></span>
+          <span class="brand-sub">Foundation</span>
+        </span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <!-- Placeholder links for Members 2, 3, and 4 modules -->
+          <li><a href="programs.html" class="nav-link" data-page="programs">Programs</a></li>
+          <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+          <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions-mobile">
+          <button type="button" class="btn btn-gold btn-block" data-open-modal="register">
+            Register Now
+          </button>
+        </div>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Toggle -->
+      <div class="header-actions">
+        <button type="button" class="btn btn-gold btn-sm desktop-cta" data-open-modal="register">
+          Register Now
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-primary" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-gold" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <div class="eyebrow eyebrow-light">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Student Development &amp; Technology Initiative
+          </div>
+
+          <h1 class="hero-title">
+            Empowering Innovation.
+            <span class="text-gold">Building Tomorrow.</span>
+          </h1>
+
+          <p class="hero-description">
+            SpireX Foundation equips students with practical technology skills, guided mentorship,
+            and a collaborative space to turn curiosity into real-world innovation and lasting
+            career growth.
+          </p>
+
+          <div class="hero-actions">
+            <a href="programs.html" class="btn btn-gold btn-lg">
+              Explore Programs
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path
+                  d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline-light btn-lg" data-open-modal="register">
+              Get Started
+            </button>
+          </div>
+
+          <div class="hero-pillars" aria-label="Core focus areas">
+            <span class="pillar-chip">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                <path d="M5 10.5L8.5 14L15.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Practical Learning
+            </span>
+            <span class="pillar-chip">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                <path d="M5 10.5L8.5 14L15.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Guided Mentorship
+            </span>
+            <span class="pillar-chip">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                <path d="M5 10.5L8.5 14L15.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Future-Ready Skills
+            </span>
+          </div>
+        </div>
+
+        <!-- Custom Vector Tech / Education Visual (zero external image dependencies) -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-frame">
+            <svg viewBox="0 0 540 440" class="hero-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#132D61" stop-opacity="0.96" />
+                  <stop offset="100%" stop-color="#0B1B3B" stop-opacity="0.98" />
+                </linearGradient>
+                <linearGradient id="royalPanel" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2563EB" />
+                  <stop offset="100%" stop-color="#173E8F" />
+                </linearGradient>
+                <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#F5B82E" />
+                  <stop offset="100%" stop-color="#FCD34D" />
+                </linearGradient>
+              </defs>
+
+              <!-- Outer Ambient Rings -->
+              <circle cx="270" cy="220" r="192" stroke="#3B82F6" stroke-opacity="0.18" stroke-dasharray="6 8" stroke-width="1.5" />
+              <circle cx="270" cy="220" r="148" stroke="#F5B82E" stroke-opacity="0.22" stroke-width="1.2" />
+
+              <!-- Connection Nodes -->
+              <line x1="92" y1="92" x2="178" y2="132" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5" />
+              <line x1="448" y1="108" x2="386" y2="148" stroke="#F5B82E" stroke-opacity="0.4" stroke-width="1.5" />
+              <line x1="108" y1="354" x2="180" y2="306" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5" />
+              <circle cx="92" cy="92" r="7" fill="#1E4DB7" stroke="#93C5FD" stroke-width="2" />
+              <circle cx="448" cy="108" r="8" fill="#F5B82E" />
+              <circle cx="108" cy="354" r="6" fill="#3B82F6" />
+
+              <!-- Main Learning Workspace Panel -->
+              <rect x="74" y="76" width="388" height="278" rx="22" fill="url(#cardBg)" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="1.5" />
+
+              <!-- Window Header Bar -->
+              <rect x="74" y="76" width="388" height="44" rx="22" fill="#0F2552" />
+              <rect x="74" y="100" width="388" height="20" fill="#0F2552" />
+              <circle cx="102" cy="98" r="5" fill="#F5B82E" />
+              <circle cx="119" cy="98" r="5" fill="#60A5FA" />
+              <circle cx="136" cy="98" r="5" fill="#334E80" />
+              <rect x="164" y="92" width="142" height="12" rx="6" fill="#1D3D7A" />
+              <rect x="378" y="90" width="60" height="16" rx="8" fill="#1E4DB7" />
+
+              <!-- Left Code / Curriculum Module -->
+              <rect x="98" y="140" width="194" height="186" rx="14" fill="#0A1836" stroke="#264785" stroke-width="1.2" />
+              <rect x="116" y="160" width="82" height="10" rx="5" fill="#F5B82E" />
+              <rect x="116" y="182" width="146" height="8" rx="4" fill="#3B82F6" fill-opacity="0.7" />
+              <rect x="130" y="200" width="120" height="8" rx="4" fill="#93C5FD" fill-opacity="0.55" />
+              <rect x="130" y="218" width="138" height="8" rx="4" fill="#60A5FA" fill-opacity="0.45" />
+              <rect x="116" y="236" width="96" height="8" rx="4" fill="#3B82F6" fill-opacity="0.7" />
+
+              <!-- Mini Skill Progress Bars (purely visual) -->
+              <rect x="116" y="266" width="156" height="8" rx="4" fill="#173060" />
+              <rect x="116" y="266" width="118" height="8" rx="4" fill="url(#goldLine)" />
+              <rect x="116" y="286" width="156" height="8" rx="4" fill="#173060" />
+              <rect x="116" y="286" width="134" height="8" rx="4" fill="#3B82F6" />
+              <rect x="116" y="304" width="102" height="6" rx="3" fill="#23427A" />
+
+              <!-- Right Royal Blue Innovation Card -->
+              <rect x="308" y="140" width="130" height="108" rx="14" fill="url(#royalPanel)" />
+              <circle cx="373" cy="184" r="24" fill="#FFFFFF" fill-opacity="0.14" />
+              <path
+                d="M363 191L373 171L383 191M367 187H379"
+                stroke="#F5B82E"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect x="333" y="220" width="80" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.9" />
+              <rect x="346" y="234" width="54" height="6" rx="3" fill="#BFDBFE" fill-opacity="0.75" />
+
+              <!-- Bottom-Right Mini Card -->
+              <rect x="308" y="260" width="130" height="66" rx="14" fill="#112A5C" stroke="#2B54A3" stroke-width="1.2" />
+              <rect x="324" y="276" width="18" height="34" rx="4" fill="#2563EB" />
+              <rect x="348" y="286" width="18" height="24" rx="4" fill="#60A5FA" />
+              <rect x="372" y="272" width="18" height="38" rx="4" fill="#F5B82E" />
+              <rect x="396" y="280" width="18" height="30" rx="4" fill="#3B82F6" />
+
+              <!-- Floating Top Badge -->
+              <g class="float-slow">
+                <rect x="38" y="176" width="142" height="50" rx="14" fill="#FFFFFF" />
+                <circle cx="64" cy="201" r="14" fill="#EFF6FF" />
+                <path
+                  d="M58 201L62.5 205.5L70.5 196.5"
+                  stroke="#1E4DB7"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <text x="86" y="198" fill="#0B1F44" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700">Hands-On</text>
+                <text x="86" y="213" fill="#526586" font-family="Poppins, sans-serif" font-size="10" font-weight="500">Project Labs</text>
+              </g>
+
+              <!-- Floating Bottom Badge -->
+              <g class="float-reverse">
+                <rect x="346" y="324" width="160" height="52" rx="14" fill="#FFFFFF" />
+                <circle cx="373" cy="350" r="14" fill="#FEF3C7" />
+                <path
+                  d="M373 341L375.8 346.8L382 347.7L377.5 352.1L378.6 358.3L373 355.3L367.4 358.3L368.5 352.1L364 347.7L370.2 346.8L373 341Z"
+                  fill="#D9940B"
+                />
+                <text x="396" y="347" fill="#0B1F44" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700">Innovation</text>
+                <text x="396" y="362" fill="#526586" font-family="Poppins, sans-serif" font-size="10" font-weight="500">Guided Growth</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SPIREX FOUNDATION
+         ========================================================= -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <!-- About Illustration -->
+        <div class="about-media reveal">
+          <div class="about-visual-card">
+            <svg viewBox="0 0 460 360" class="about-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration representing student collaboration, learning, and technology growth">
+              <defs>
+                <linearGradient id="aboutBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#EEF4FF" />
+                  <stop offset="100%" stop-color="#DCE8FF" />
+                </linearGradient>
+                <linearGradient id="aboutNavy" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0B1F44" />
+                  <stop offset="100%" stop-color="#1E4DB7" />
+                </linearGradient>
+              </defs>
+
+              <rect width="460" height="360" rx="24" fill="url(#aboutBg)" />
+
+              <!-- Subtle Decorative Shapes -->
+              <circle cx="395" cy="68" r="46" fill="#F5B82E" fill-opacity="0.18" />
+              <circle cx="72" cy="296" r="54" fill="#1E4DB7" fill-opacity="0.1" />
+
+              <!-- Central Stylized Platform -->
+              <rect x="64" y="64" width="332" height="232" rx="18" fill="#FFFFFF" stroke="#D5E3FA" stroke-width="2" />
+
+              <!-- Top Banner inside card -->
+              <rect x="86" y="88" width="176" height="92" rx="14" fill="url(#aboutNavy)" />
+              <path
+                d="M116 146L146 116L164 134L198 100"
+                stroke="#F5B82E"
+                stroke-width="3.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="198" cy="100" r="5" fill="#F5B82E" />
+              <rect x="108" y="158" width="96" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.75" />
+
+              <!-- Side Mentorship Tile -->
+              <rect x="278" y="88" width="96" height="92" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" />
+              <circle cx="326" cy="121" r="16" fill="#1E4DB7" />
+              <path d="M300 164C300 151.85 311.64 142 326 142C340.36 142 352 151.85 352 164" stroke="#1E4DB7" stroke-width="4" stroke-linecap="round" />
+              <circle cx="348" cy="106" r="6" fill="#F5B82E" />
+
+              <!-- Bottom Pillar Cards inside illustration -->
+              <rect x="86" y="198" width="90" height="74" rx="12" fill="#F8FAFF" stroke="#DCE8FF" stroke-width="1.5" />
+              <rect x="102" y="214" width="28" height="28" rx="8" fill="#1E4DB7" fill-opacity="0.12" />
+              <path d="M110 228H122M116 222V234" stroke="#1E4DB7" stroke-width="2.4" stroke-linecap="round" />
+              <rect x="102" y="250" width="56" height="7" rx="3.5" fill="#0B1F44" fill-opacity="0.7" />
+
+              <rect x="188" y="198" width="90" height="74" rx="12" fill="#F8FAFF" stroke="#DCE8FF" stroke-width="1.5" />
+              <rect x="204" y="214" width="28" height="28" rx="8" fill="#FEF3C7" />
+              <circle cx="218" cy="228" r="6" stroke="#C78506" stroke-width="2.4" />
+              <rect x="204" y="250" width="58" height="7" rx="3.5" fill="#0B1F44" fill-opacity="0.7" />
+
+              <rect x="290" y="198" width="84" height="74" rx="12" fill="#F8FAFF" stroke="#DCE8FF" stroke-width="1.5" />
+              <rect x="306" y="214" width="28" height="28" rx="8" fill="#DBEAFE" />
+              <path d="M313 231L319 224L324 229L329 223" stroke="#1E4DB7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="306" y="250" width="50" height="7" rx="3.5" fill="#0B1F44" fill-opacity="0.7" />
+
+              <!-- Corner Accent Ribbon -->
+              <rect x="36" y="42" width="114" height="32" rx="16" fill="#0B1F44" />
+              <circle cx="56" cy="58" r="5" fill="#F5B82E" />
+              <text x="69" y="62" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="11" font-weight="600">Learn &amp; Build</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- About Content -->
+        <div class="about-content reveal">
+          <span class="section-tag">About SpireX Foundation</span>
+          <h2 class="section-title">
+            Shaping curious learners into <span class="text-royal">capable innovators</span>
+          </h2>
+          <p class="section-text">
+            SpireX Foundation is a student-focused education and technology initiative built to
+            bridge the gap between classroom concepts and practical application. We encourage
+            learners to explore modern technologies, collaborate on meaningful ideas, and develop
+            the confidence required for future careers.
+          </p>
+          <p class="section-text">
+            Whether a student is taking their first steps in technology or looking to deepen their
+            problem-solving skills, our foundation emphasizes hands-on growth, curiosity, and
+            purposeful direction.
+          </p>
+
+          <ul class="about-highlights">
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <path d="M4.5 10.5L8 14L15.5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span><strong>Student Development:</strong> Structured growth focused on curiosity and fundamentals.</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <path d="M4.5 10.5L8 14L15.5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span><strong>Technology &amp; Innovation:</strong> Encouraging creative, modern problem-solving.</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+                  <path d="M4.5 10.5L8 14L15.5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span><strong>Career Growth:</strong> Building readiness, collaboration, and practical confidence.</span>
+            </li>
+          </ul>
+
+          <a href="#mission-vision" class="btn btn-primary">
+            Learn More
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+              <path
+                d="M10 4.5V15.5M10 15.5L5.5 11M10 15.5L14.5 11"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MISSION & VISION SECTION
+         ========================================================= -->
+    <section class="section section-tinted" id="mission-vision">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Purpose</span>
+          <h2 class="section-title">Mission &amp; <span class="text-royal">Vision</span></h2>
+          <p class="section-subtitle">
+            Clear guiding principles that shape every learning experience and initiative at SpireX Foundation.
+          </p>
+        </div>
+
+        <div class="mv-grid">
+          <!-- Mission Card -->
+          <article class="card mv-card mv-mission reveal">
+            <div class="mv-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+                <circle cx="14" cy="14" r="10" stroke="currentColor" stroke-width="2.2" />
+                <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="2.2" />
+                <circle cx="14" cy="14" r="2" fill="currentColor" />
+              </svg>
+            </div>
+            <span class="mv-label">Our Mission</span>
+            <h3 class="mv-heading">Action Through Learning</h3>
+            <p class="mv-statement">
+              Empower students through technology, practical learning and innovation.
+            </p>
+            <p class="mv-note">
+              We focus on accessible, hands-on experiences that help learners build real technical
+              fluency and turn ideas into tangible outcomes.
+            </p>
+          </article>
+
+          <!-- Vision Card -->
+          <article class="card mv-card mv-vision reveal">
+            <div class="mv-icon-wrap mv-icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+                <path
+                  d="M2.5 14C5.5 8.5 9.5 6 14 6C18.5 6 22.5 8.5 25.5 14C22.5 19.5 18.5 22 14 22C9.5 22 5.5 19.5 2.5 14Z"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+                <circle cx="14" cy="14" r="3.6" stroke="currentColor" stroke-width="2.2" />
+              </svg>
+            </div>
+            <span class="mv-label mv-label-gold">Our Vision</span>
+            <h3 class="mv-heading">Preparing What Comes Next</h3>
+            <p class="mv-statement">
+              Build a skilled, innovative and future-ready generation.
+            </p>
+            <p class="mv-note">
+              We envision learners who step into tomorrow with adaptability, ethical judgment,
+              creative thinking, and strong technical foundations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WHY CHOOSE SPIREX SECTION
+         ========================================================= -->
+    <section class="section" id="why-spirex">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Why Choose SpireX</span>
+          <h2 class="section-title">Designed for <span class="text-royal">Meaningful Growth</span></h2>
+          <p class="section-subtitle">
+            Four core pillars that support students as they learn, build, collaborate, and prepare for their future.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path
+                  d="M8 9L4 12L8 15M16 9L20 12L16 15M13.5 6L10.5 18"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="feature-title">Practical Learning</h3>
+            <p class="feature-text">
+              Move beyond passive theory with hands-on activities, structured exercises, and
+              project-driven exploration that reinforce real understanding.
+            </p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="card feature-card reveal">
+            <div class="feature-icon feature-icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path
+                  d="M16 20V18C16 16.34 14.21 15 12 15C9.79 15 8 16.34 8 18V20M12 12C13.93 12 15.5 10.43 15.5 8.5C15.5 6.57 13.93 5 12 5C10.07 5 8.5 6.57 8.5 8.5C8.5 10.43 10.07 12 12 12Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M19 9.5L21 7.5M21 7.5L19 5.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="feature-title">Mentorship</h3>
+            <p class="feature-text">
+              Learn with thoughtful guidance, constructive feedback, and collaborative support that
+              helps students stay focused and overcome challenges.
+            </p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path
+                  d="M12 3C8.69 3 6 5.69 6 9C6 11.2 7.19 13.12 8.97 14.16C9.5 14.47 9.85 15.02 9.93 15.63L10 16.5H14L14.07 15.63C14.15 15.02 14.5 14.47 15.03 14.16C16.81 13.12 18 11.2 18 9C18 5.69 15.31 3 12 3Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <path d="M10 19.5H14M10.75 22H13.25" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Innovation</h3>
+            <p class="feature-text">
+              Foster curiosity, experimentation, and creative problem-solving so students feel
+              confident questioning assumptions and building original solutions.
+            </p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="card feature-card reveal">
+            <div class="feature-icon feature-icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path
+                  d="M4 18L9.5 12.5L13 16L20 8"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path d="M15.5 8H20V12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Career Development</h3>
+            <p class="feature-text">
+              Strengthen portfolio readiness, teamwork, communication, and foundational workplace
+              habits to support long-term academic and career pathways.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CALL TO ACTION BAND
+         ========================================================= -->
+    <section class="cta-section" id="get-started">
+      <div class="container cta-box reveal">
+        <div class="cta-copy">
+          <span class="eyebrow eyebrow-light">Take the Next Step</span>
+          <h2 class="cta-title">Ready to grow with SpireX Foundation?</h2>
+          <p class="cta-subtitle">
+            Explore upcoming learning pathways or express your interest to join our student community.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <button type="button" class="btn btn-gold btn-lg" data-open-modal="register">
+            Register Now
+          </button>
+          <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (Shared across team pages)
+       Note: Contact and social details are intentional placeholders.
+       ========================================================= -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-brand-col">
+        <a href="#home" class="brand brand-footer" aria-label="SpireX Foundation Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="10" fill="rgba(255,255,255,0.1)" />
+              <path
+                d="M11 28L18.2 13.5L21.8 20.5L25.4 13.5L29 20.5"
+                stroke="#FFFFFF"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M16 28L20 20L24 28"
+                stroke="#F5B82E"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="29" cy="12" r="2.6" fill="#F5B82E" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name brand-name-light">Spire<span class="brand-accent">X</span></span>
+            <span class="brand-sub brand-sub-light">Foundation</span>
+          </span>
+        </a>
+        <p class="footer-description">
+          Empowering Innovation. Building Tomorrow. Dedicated to student development, technology,
+          practical learning, and future-ready growth.
+        </p>
+
+        <!-- Social Media Placeholders -->
+        <div class="social-links" aria-label="Social media placeholders">
+          <a href="#" class="social-link" data-placeholder="LinkedIn link placeholder" aria-label="LinkedIn (placeholder)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M6.5 9.5V18M6.5 6.2V6.3M10.5 18V9.5M10.5 13C10.5 10.8 12.2 9.5 14 9.5C15.9 9.5 17.5 10.9 17.5 13.2V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" data-placeholder="GitHub link placeholder" aria-label="GitHub (placeholder)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M9 19C4.5 20.4 4.5 16.5 3 16M15 21V17.5C15 16.4 14.6 15.6 14 15.1C16.8 14.8 19.7 13.7 19.7 8.9C19.7 7.6 19.2 6.5 18.4 5.7C18.5 5.4 18.9 4.1 18.2 2.4C18.2 2.4 17.2 2.1 15 3.6C13.1 3.1 10.9 3.1 9 3.6C6.8 2.1 5.8 2.4 5.8 2.4C5.1 4.1 5.5 5.4 5.6 5.7C4.8 6.5 4.3 7.6 4.3 8.9C4.3 13.7 7.2 14.8 10 15.1C9.4 15.6 9 16.4 9 17.5V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" data-placeholder="Instagram link placeholder" aria-label="Instagram (placeholder)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="4.5" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="3.6" stroke="currentColor" stroke-width="2" />
+              <circle cx="17" cy="7" r="1" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" data-placeholder="X / Twitter link placeholder" aria-label="X / Twitter (placeholder)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M5 4L19 20M19 4L5 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation Column -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Explore Column -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#mission-vision">Mission &amp; Vision</a></li>
+          <li><a href="#why-spirex">Why Choose SpireX</a></li>
+          <li><button type="button" class="footer-link-btn" data-open-modal="register">Register Now</button></li>
+        </ul>
+      </div>
+
+      <!-- Contact Placeholders Column -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <span class="contact-placeholder">[Official email placeholder]</span>
+          </li>
+          <li>
+            <span class="contact-label">Phone</span>
+            <span class="contact-placeholder">[Official phone placeholder]</span>
+          </li>
+          <li>
+            <span class="contact-label">Location</span>
+            <span class="contact-placeholder">[Official address placeholder]</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">
+        &copy; <span id="current-year">2026</span> SpireX Foundation. All rights reserved.
+      </p>
+      <p class="footer-note">Home Page Module &bull; Placeholder links connect to team pages</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       REGISTRATION MODAL (Frontend-only demo placeholder)
+       ========================================================= -->
+  <div class="modal-overlay" id="register-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close registration modal">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="section-tag">Get Started</span>
+        <h2 class="modal-title" id="modal-title">Register Interest</h2>
+        <p class="modal-subtitle">
+          This is a frontend preview form for the Home Page module. No data is stored or sent to a server.
+        </p>
+      </div>
+
+      <form class="modal-form" id="register-form" novalidate>
+        <div class="form-group">
+          <label for="reg-name">Full Name</label>
+          <input type="text" id="reg-name" name="name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="reg-email">Email Address</label>
+          <input type="email" id="reg-email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="reg-interest">Area of Interest</label>
+          <select id="reg-interest" name="interest" required>
+            <option value="">Select an area</option>
+            <option value="practical-learning">Practical Learning</option>
+            <option value="mentorship">Mentorship</option>
+            <option value="innovation">Innovation &amp; Projects</option>
+            <option value="career-development">Career Development</option>
+          </select>
+        </div>
+
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Preview Form</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+      <path d="M10 15.5V4.5M10 4.5L5.5 9M10 4.5L14.5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
